@@ -159,12 +159,12 @@ TextureImporter:
       name: Mossy - MossyHills_0
       rect:
         serializedVersion: 2
-        x: 136
-        y: 1797
-        width: 9
-        height: 14
+        x: 135
+        y: 1646
+        width: 260
+        height: 321
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -181,12 +181,12 @@ TextureImporter:
       name: Mossy - MossyHills_1
       rect:
         serializedVersion: 2
-        x: 137
-        y: 1647
-        width: 257
-        height: 319
+        x: 386
+        y: 1793
+        width: 17
+        height: 18
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -203,12 +203,12 @@ TextureImporter:
       name: Mossy - MossyHills_2
       rect:
         serializedVersion: 2
-        x: 387
-        y: 1794
-        width: 15
-        height: 16
+        x: 688
+        y: 1522
+        width: 1159
+        height: 490
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -225,12 +225,12 @@ TextureImporter:
       name: Mossy - MossyHills_3
       rect:
         serializedVersion: 2
-        x: 689
-        y: 1523
-        width: 1156
-        height: 487
+        x: 665
+        y: 1527
+        width: 10
+        height: 12
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -247,12 +247,12 @@ TextureImporter:
       name: Mossy - MossyHills_4
       rect:
         serializedVersion: 2
-        x: 666
-        y: 1528
-        width: 8
-        height: 10
+        x: 56
+        y: 1136
+        width: 9
+        height: 12
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -269,12 +269,12 @@ TextureImporter:
       name: Mossy - MossyHills_5
       rect:
         serializedVersion: 2
-        x: 57
-        y: 1137
-        width: 7
-        height: 10
+        x: 67
+        y: 1104
+        width: 383
+        height: 372
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -291,12 +291,12 @@ TextureImporter:
       name: Mossy - MossyHills_6
       rect:
         serializedVersion: 2
-        x: 68
-        y: 1106
-        width: 381
-        height: 368
+        x: 645
+        y: 573
+        width: 1243
+        height: 861
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -313,12 +313,12 @@ TextureImporter:
       name: Mossy - MossyHills_7
       rect:
         serializedVersion: 2
-        x: 647
-        y: 575
-        width: 1239
-        height: 858
+        x: 132
+        y: 590
+        width: 286
+        height: 318
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -335,12 +335,12 @@ TextureImporter:
       name: Mossy - MossyHills_8
       rect:
         serializedVersion: 2
-        x: 134
-        y: 591
-        width: 283
-        height: 315
+        x: 61
+        y: 86
+        width: 1328
+        height: 454
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -357,12 +357,12 @@ TextureImporter:
       name: Mossy - MossyHills_9
       rect:
         serializedVersion: 2
-        x: 63
-        y: 87
-        width: 1324
-        height: 451
+        x: 1444
+        y: 123
+        width: 9
+        height: 12
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -379,12 +379,12 @@ TextureImporter:
       name: Mossy - MossyHills_10
       rect:
         serializedVersion: 2
-        x: 1445
-        y: 124
-        width: 7
-        height: 10
+        x: 1455
+        y: 42
+        width: 536
+        height: 427
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -397,33 +397,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: Mossy - MossyHills_11
-      rect:
-        serializedVersion: 2
-        x: 1456
-        y: 43
-        width: 534
-        height: 425
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 29ae85e136078ce48986cdda8bdfcf05
-      internalID: 287331249
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 059f12f4d3c61dd4b9086c3e4d233556
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -431,14 +409,11 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries:
-      - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+      entries: []
     nameFileIdTable:
       Mossy - MossyHills_0: 3514928116938629718
       Mossy - MossyHills_1: 9196199614169273764
       Mossy - MossyHills_10: 3261154557777638673
-      Mossy - MossyHills_11: 287331249
       Mossy - MossyHills_2: -3998603462432932004
       Mossy - MossyHills_3: -6975029565482363027
       Mossy - MossyHills_4: -4689919656177448304
