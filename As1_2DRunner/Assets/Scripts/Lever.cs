@@ -24,9 +24,9 @@ public class Lever : MonoBehaviour
             blocksToDestroy1[i] = blocksParent.GetChild(i).gameObject;
         }
 
-        
-        //if (pressEText != null)
-        //    pressEText.SetActive(false);
+
+        if (pressEText != null)
+            pressEText.SetActive(false);
     }
 
     // Update is called once per frame
@@ -54,9 +54,9 @@ public class Lever : MonoBehaviour
                 Destroy(block);
         }
 
-        
-        //if (pressEText != null)
-            //pressEText.SetActive(false);
+
+        if (pressEText != null)
+            pressEText.SetActive(false);
 
         //Debug.Log("lever activated");
     }
