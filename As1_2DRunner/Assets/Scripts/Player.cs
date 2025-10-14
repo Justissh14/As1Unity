@@ -7,7 +7,7 @@ public class TienPlayer : MonoBehaviour
     [SerializeField] private float _moveSpeed = 5f;
     [SerializeField] private float _jumpForce = 10f;
     [SerializeField] private Transform _playerRotation;
-    //[SerializeField] private Animator _animator;
+    [SerializeField] private Animator _animator;
 
     private float _horizontalMovement;
     private bool _jumpPressed;
@@ -17,7 +17,7 @@ public class TienPlayer : MonoBehaviour
 
     void OnCollisionEnter2D(Collision2D collision)
     {
-        // Only set grounded if touching something below
+        
         if (collision.contacts[0].normal.y > 0.5f)
             _isGrounded = true;
     }
@@ -39,8 +39,6 @@ public class TienPlayer : MonoBehaviour
 
         //Debug.Log(_playerRotation.rotation.y);
 
-
-        // Jump input
         if (Keyboard.current.spaceKey.wasPressedThisFrame)
         {
             _jumpPressed = true;
@@ -67,75 +65,39 @@ public class TienPlayer : MonoBehaviour
             _jumpPressed = false;
         }
 
-        // Optional: Animations (commented)
-        /*
-        bool isMoving = _horizontalMovement != 0;
-        _animator.SetBool("isMoving", isMoving);
-        */
+        
     }
 
-    // Input System callback for horizontal movement
+
     public void OnMove(InputValue value)
     {
-
         ResetAnimDirection();
-        _isMoving = (value.Get<Vector2>() != Vector2.zero);
+        _horizontalMovement = value.Get<Vector2>().x;
+        _isMoving = (_horizontalMovement != 0); 
 
         if (_isMoving)
         {
-            //_animator.SetLayerWeight(1, 1);
+            _animator.SetBool("Running", true);
 
-            if (value.Get<Vector2>().x != 0)
-            {
-
-                if (value.Get<Vector2>().x < 0)
-                {
-                    //_animator.SetBool("Left", true);
-                    _playerRotation.rotation = Quaternion.Euler(0, 180, 0);
-                }
-                else
-                {
-                    //_animator.SetBool("Right", true);
-                    _playerRotation.rotation = Quaternion.Euler(0, 0, 0);
-                }
-
-            }
+            
+            if (_horizontalMovement < 0)
+                _playerRotation.rotation = Quaternion.Euler(0, 180, 0);
             else
-            {
-                if (value.Get<Vector2>().y < 0)
-                {
-                    //_animator.SetBool("Forward", true);
-                }
-                else
-                {
-                    //_animator.SetBool("Backward", true);
-                }
-
-
-            }
-
-
+                _playerRotation.rotation = Quaternion.Euler(0, 0, 0);
         }
         else
         {
-
-            //_animator.SetLayerWeight(1, 0);
-            //_animator.SetLayerWeight(2, 0);
-
+            _animator.SetBool("Idle", true);
+            
+            _animator.SetBool("Running", false);
         }
-
-
-        _horizontalMovement = value.Get<Vector2>().x;
-
-       
     }
+
 
     private void ResetAnimDirection()
     {
-        // Reset all direction booleans
-        // _animator.SetBool("Left", false);
-        // _animator.SetBool("Right", false);
-        // _animator.SetBool("Forward", false);
-        // _animator.SetBool("Backward", false);
+
+        _animator.SetBool("Idle", false);
+        _animator.SetBool("Running", false);
     }
 }

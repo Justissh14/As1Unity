@@ -17257,8 +17257,8 @@ Tilemap:
   - first: {x: 18, y: -1, z: 0}
     second:
       serializedVersion: 2
-      m_TileIndex: 3
-      m_TileSpriteIndex: 3
+      m_TileIndex: 9
+      m_TileSpriteIndex: 9
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
@@ -32072,7 +32072,7 @@ Tilemap:
     m_Data: {fileID: 11400000, guid: 23eba8831567fa249a03fe9ae35650a8, type: 2}
   - m_RefCount: 11
     m_Data: {fileID: 11400000, guid: 6ec98c5879ce8ac469094647535fe129, type: 2}
-  - m_RefCount: 10
+  - m_RefCount: 9
     m_Data: {fileID: 11400000, guid: daf2b11f5c7abf5479acf79772484e28, type: 2}
   - m_RefCount: 8
     m_Data: {fileID: 11400000, guid: 3a90d2ac8643c69439b968a405d5c752, type: 2}
@@ -32084,7 +32084,7 @@ Tilemap:
     m_Data: {fileID: 11400000, guid: 1194334953567f643a29882cb30aa38a, type: 2}
   - m_RefCount: 22
     m_Data: {fileID: 11400000, guid: 40def531c09521f4eaee6f063eec041e, type: 2}
-  - m_RefCount: 42
+  - m_RefCount: 43
     m_Data: {fileID: 11400000, guid: 8a1a2c8db50671d48a60fd53b6ba6bf3, type: 2}
   - m_RefCount: 1171
     m_Data: {fileID: 11400000, guid: 95a1ff1e6aeb05b45ba4cc5ff66c5e31, type: 2}
@@ -32115,7 +32115,7 @@ Tilemap:
     m_Data: {fileID: -63262209, guid: 4c8a96a02d853f84db9c80d5ea7cee6d, type: 3}
   - m_RefCount: 11
     m_Data: {fileID: -441717697, guid: 4c8a96a02d853f84db9c80d5ea7cee6d, type: 3}
-  - m_RefCount: 10
+  - m_RefCount: 9
     m_Data: {fileID: 7259486388594807647, guid: 4c8a96a02d853f84db9c80d5ea7cee6d, type: 3}
   - m_RefCount: 8
     m_Data: {fileID: 1347769028, guid: 4c8a96a02d853f84db9c80d5ea7cee6d, type: 3}
@@ -32127,7 +32127,7 @@ Tilemap:
     m_Data: {fileID: -1692245868, guid: 4c8a96a02d853f84db9c80d5ea7cee6d, type: 3}
   - m_RefCount: 3
     m_Data: {fileID: -1062095384, guid: 4c8a96a02d853f84db9c80d5ea7cee6d, type: 3}
-  - m_RefCount: 42
+  - m_RefCount: 43
     m_Data: {fileID: -76695620, guid: 4c8a96a02d853f84db9c80d5ea7cee6d, type: 3}
   - m_RefCount: 1171
     m_Data: {fileID: 1970234389, guid: 4c8a96a02d853f84db9c80d5ea7cee6d, type: 3}
@@ -32687,6 +32687,7 @@ GameObject:
   - component: {fileID: 1086041852}
   - component: {fileID: 1086041851}
   - component: {fileID: 1086041850}
+  - component: {fileID: 1086041854}
   m_Layer: 0
   m_Name: Tien
   m_TagString: Untagged
@@ -32813,6 +32814,7 @@ MonoBehaviour:
   _moveSpeed: 5
   _jumpForce: 7
   _playerRotation: {fileID: 1086041849}
+  _animator: {fileID: 1086041854}
 --- !u!61 &1086041852
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -32886,6 +32888,28 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
+--- !u!95 &1086041854
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1086041847}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 301b1895b671be240904ac8eda2c9c71, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
