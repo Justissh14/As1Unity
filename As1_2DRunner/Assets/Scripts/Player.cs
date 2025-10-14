@@ -13,6 +13,9 @@ public class TienPlayer : MonoBehaviour
     private bool _jumpPressed;
     private bool _isMoving;
     private bool _isGrounded;
+    private bool _isAlive = true;
+    private float _playerHealth = 100;
+    
 
 
     void OnCollisionEnter2D(Collision2D collision)
@@ -30,7 +33,7 @@ public class TienPlayer : MonoBehaviour
 
     private void Start()
     {
-        
+        _isAlive = true;
         _isMoving = false;
     }
 
@@ -100,4 +103,26 @@ public class TienPlayer : MonoBehaviour
         _animator.SetBool("Idle", false);
         _animator.SetBool("Running", false);
     }
+
+    public void TakeDamage(float damage)
+    {
+        if (!_isAlive) return;
+        _playerHealth -= damage;
+        
+        if (_playerHealth <= 0)
+        {
+            Death();
+        }
+    }
+
+
+    private void Death()
+    {
+        Debug.Log("Player Died");
+        _isAlive = false;
+        gameObject.SetActive(false);
+        GameManager.Instance.GameOver();
+    }
+
+
 }
