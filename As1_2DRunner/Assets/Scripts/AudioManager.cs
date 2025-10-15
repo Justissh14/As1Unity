@@ -29,7 +29,6 @@ public class AudioManager : MonoBehaviour
     {
         if (bgmSource.clip == clip) return;
         bgmSource.clip = clip;
-        bgmSource.volume = PlayerPrefs.GetFloat("BGMVolume", 0.5f);
         bgmSource.Play();
 
     }

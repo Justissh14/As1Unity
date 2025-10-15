@@ -4249,11 +4249,21 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
-  - first: {x: 34, y: -6, z: 0}
+  - first: {x: 32, y: -6, z: 0}
     second:
       serializedVersion: 2
-      m_TileIndex: 11
+      m_TileIndex: 9
       m_TileSpriteIndex: 11
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 41, y: -6, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 22
+      m_TileSpriteIndex: 22
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
@@ -8979,12 +8989,12 @@ Tilemap:
     m_Data: {fileID: 11400000, guid: 2a58509c8f66c7b46809070f2d4202d2, type: 2}
   - m_RefCount: 3
     m_Data: {fileID: 11400000, guid: 2507d9b3741d6e7478f043bba6ea5477, type: 2}
-  - m_RefCount: 0
-    m_Data: {fileID: 0}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 98a2d0c7698cb9e4bb71c32d7a639e37, type: 2}
   - m_RefCount: 2
     m_Data: {fileID: 11400000, guid: b14fca3c3fdefa5489b7bae83d524ad6, type: 2}
-  - m_RefCount: 1
-    m_Data: {fileID: 11400000, guid: 322b7ffd7dfec1743a39cba71638643a, type: 2}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
   - m_RefCount: 12
     m_Data: {fileID: 11400000, guid: 1046e25b871bbf44d8e97ff6dc90929f, type: 2}
   - m_RefCount: 96
@@ -9005,6 +9015,8 @@ Tilemap:
     m_Data: {fileID: 11400000, guid: 95a1ff1e6aeb05b45ba4cc5ff66c5e31, type: 2}
   - m_RefCount: 9
     m_Data: {fileID: 11400000, guid: c69debfb7dcb4814a8a4a81bf3927a26, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: dcd1d3601f5e1a0448d2e4a758323c0e, type: 2}
   m_TileSpriteArray:
   - m_RefCount: 10
     m_Data: {fileID: 918703562, guid: 4c8a96a02d853f84db9c80d5ea7cee6d, type: 3}
@@ -9029,7 +9041,7 @@ Tilemap:
   - m_RefCount: 2
     m_Data: {fileID: 300074574, guid: 4c8a96a02d853f84db9c80d5ea7cee6d, type: 3}
   - m_RefCount: 1
-    m_Data: {fileID: 1476941838, guid: 4c8a96a02d853f84db9c80d5ea7cee6d, type: 3}
+    m_Data: {fileID: -1349426780, guid: 4c8a96a02d853f84db9c80d5ea7cee6d, type: 3}
   - m_RefCount: 12
     m_Data: {fileID: -1404402131, guid: 4c8a96a02d853f84db9c80d5ea7cee6d, type: 3}
   - m_RefCount: 96
@@ -9050,8 +9062,10 @@ Tilemap:
     m_Data: {fileID: 1970234389, guid: 4c8a96a02d853f84db9c80d5ea7cee6d, type: 3}
   - m_RefCount: 9
     m_Data: {fileID: 1730956406, guid: 4c8a96a02d853f84db9c80d5ea7cee6d, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 1309445669, guid: 4c8a96a02d853f84db9c80d5ea7cee6d, type: 3}
   m_TileMatrixArray:
-  - m_RefCount: 775
+  - m_RefCount: 776
     m_Data:
       e00: 1
       e01: 0
@@ -9088,7 +9102,7 @@ Tilemap:
       e32: 0
       e33: 1
   m_TileColorArray:
-  - m_RefCount: 790
+  - m_RefCount: 791
     m_Data: {r: 1, g: 1, b: 1, a: 1}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
@@ -56408,6 +56422,7 @@ GameObject:
   - component: {fileID: 1086041850}
   - component: {fileID: 1086041854}
   - component: {fileID: 1086041855}
+  - component: {fileID: 1086041856}
   m_Layer: 0
   m_Name: Tien
   m_TagString: Player
@@ -56682,6 +56697,103 @@ MonoBehaviour:
   - {x: 0.5, y: -0.5, z: 0}
   - {x: 0.5, y: 0.5, z: 0}
   - {x: -0.5, y: 0.5, z: 0}
+--- !u!82 &1086041856
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1086041847}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: 515bbc0e7619d2544b9d00b243e2a053, type: 3}
+  m_PlayOnAwake: 1
+  m_Volume: 0.07
+  m_Pitch: 1
+  Loop: 1
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &1098592157
 GameObject:
   m_ObjectHideFlags: 0
