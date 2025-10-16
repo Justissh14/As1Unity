@@ -1376,7 +1376,7 @@ GameObject:
   - component: {fileID: 338025937}
   - component: {fileID: 338025936}
   - component: {fileID: 338025938}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: CollisionLayer
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10467,7 +10467,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Lever
   blocksParent: {fileID: 13632361}
   _lever: {fileID: 409651623}
-  pressEText: {fileID: 1341911603}
+  _pressEText: {fileID: 1341911603}
+  _LeverFlip: {fileID: 8300000, guid: 5d71ff5f5f47cf84b9c1d24eaf759cf7, type: 3}
 --- !u!61 &409651627
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -10502,7 +10503,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.1, y: 0}
+  m_Offset: {x: -0.6, y: 1}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -10512,7 +10513,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 3, y: 1}
+  m_Size: {x: 3, y: 4}
   m_EdgeRadius: 0
 --- !u!1 &436644985
 GameObject:
@@ -12172,7 +12173,7 @@ GameObject:
   - component: {fileID: 639224588}
   - component: {fileID: 639224587}
   - component: {fileID: 639224586}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Block1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -57351,7 +57352,7 @@ GameObject:
   - component: {fileID: 970524452}
   - component: {fileID: 970524454}
   - component: {fileID: 970524453}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Block2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -57666,7 +57667,14 @@ MonoBehaviour:
   _moveSpeed: 5
   _jumpForce: 7
   _playerRotation: {fileID: 1086041849}
+  _groundCheck: {fileID: 1949955773}
   _animator: {fileID: 1086041854}
+  _PlayerDeath: {fileID: 8300000, guid: 5a59a8a442ae42545a29a464ec7f22ac, type: 3}
+  _JumpLand: {fileID: 8300000, guid: 0ebf381ca399bac4e9367ee3d02d5bb0, type: 3}
+  _groundCheckRadius: 0.2
+  _groundLayer:
+    serializedVersion: 2
+    m_Bits: 8
 --- !u!50 &1086041853
 Rigidbody2D:
   serializedVersion: 5
@@ -57875,7 +57883,7 @@ CapsuleCollider2D:
   m_Enabled: 1
   serializedVersion: 3
   m_Density: 1
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 6200000, guid: 27f2cf5e78aadf24a8f51a6adf400efb, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -58599,7 +58607,7 @@ GameObject:
   - component: {fileID: 1247725691}
   - component: {fileID: 1247725692}
   - component: {fileID: 1247725693}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Plank1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -59071,7 +59079,7 @@ GameObject:
   - component: {fileID: 1276879162}
   - component: {fileID: 1276879161}
   - component: {fileID: 1276879160}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: PlatformBlock (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -60877,7 +60885,7 @@ GameObject:
   - component: {fileID: 1653519323}
   - component: {fileID: 1653519322}
   - component: {fileID: 1653519324}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: PlatformBlock
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -61357,7 +61365,7 @@ GameObject:
   - component: {fileID: 1739681519}
   - component: {fileID: 1739681520}
   - component: {fileID: 1739681521}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Plank2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -63204,7 +63212,7 @@ GameObject:
   - component: {fileID: 2099543027}
   - component: {fileID: 2099543026}
   - component: {fileID: 2099543025}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: PlatformBlock (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -63356,7 +63364,7 @@ GameObject:
   - component: {fileID: 2109359005}
   - component: {fileID: 2109359007}
   - component: {fileID: 2109359006}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Block3
   m_TagString: Untagged
   m_Icon: {fileID: 0}

@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -7,7 +8,12 @@ public class TienPlayer : MonoBehaviour
     [SerializeField] private float _moveSpeed = 5f;
     [SerializeField] private float _jumpForce = 10f;
     [SerializeField] private Transform _playerRotation;
+    [SerializeField] private Transform _groundCheck;
     [SerializeField] private Animator _animator;
+    [SerializeField] private AudioClip _PlayerDeath;
+    [SerializeField] private AudioClip _JumpLand;
+    [SerializeField] private float _groundCheckRadius = 0.2f;
+    [SerializeField] private LayerMask _groundLayer;
 
 
     private float _horizontalMovement;
@@ -16,7 +22,8 @@ public class TienPlayer : MonoBehaviour
     private bool _isGrounded;
     private bool _isAlive = true;
     private float _playerHealth = 100;
-    
+    private bool _wasGrounded = true;
+
 
 
     void OnCollisionEnter2D(Collision2D collision)
@@ -25,14 +32,6 @@ public class TienPlayer : MonoBehaviour
         {
             TakeDamage(100);
         }
-
-        if (collision.contacts[0].normal.y > 0.5f)
-            _isGrounded = true;
-    }
-
-    void OnCollisionExit2D(Collision2D collision)
-    {
-        _isGrounded = false;
     }
 
 
@@ -47,10 +46,24 @@ public class TienPlayer : MonoBehaviour
 
         //Debug.Log(_playerRotation.rotation.y);
 
+        _isGrounded = Physics2D.OverlapCircle(_groundCheck.position, _groundCheckRadius, _groundLayer);
+
+        if (!_wasGrounded && _isGrounded)
+        {
+            AudioManager.Instance.PlaySFX(_JumpLand, 0.5f);
+        }
+
+        
         if (Keyboard.current.spaceKey.wasPressedThisFrame)
         {
-            _jumpPressed = true;
+            if (_isGrounded)
+            {
+                _jumpPressed = true;
+            }
         }
+
+        
+        _wasGrounded = _isGrounded;
     }
 
     void LateUpdate()
@@ -66,14 +79,14 @@ public class TienPlayer : MonoBehaviour
         
         _rigidbody2D.linearVelocity = new Vector2(_horizontalMovement * _moveSpeed, _rigidbody2D.linearVelocity.y);
 
-        
-        if (_jumpPressed)
+
+        if (_jumpPressed && _isGrounded)
         {
             _rigidbody2D.linearVelocity = new Vector2(_rigidbody2D.linearVelocity.x, _jumpForce);
             _jumpPressed = false;
         }
 
-        
+
     }
 
 
@@ -116,7 +129,9 @@ public class TienPlayer : MonoBehaviour
         
         if (_playerHealth <= 0)
         {
+            AudioManager.Instance.PlaySFX(_PlayerDeath, 0.6f);
             Death();
+            
         }
     }
 

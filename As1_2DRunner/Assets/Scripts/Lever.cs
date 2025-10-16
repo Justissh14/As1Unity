@@ -5,7 +5,8 @@ public class Lever : MonoBehaviour
 {
     [SerializeField] private Transform blocksParent;
     [SerializeField] private Transform _lever;
-    [SerializeField] private GameObject pressEText;
+    [SerializeField] private GameObject _pressEText;
+    [SerializeField] private AudioClip _LeverFlip;
 
 
     private GameObject[] blocksToDestroy1;
@@ -25,8 +26,8 @@ public class Lever : MonoBehaviour
         }
 
 
-        if (pressEText != null)
-            pressEText.SetActive(false);
+        if (_pressEText != null)
+            _pressEText.SetActive(false);
     }
 
     // Update is called once per frame
@@ -36,6 +37,7 @@ public class Lever : MonoBehaviour
         if (isPlayerInRange && !isActivated && Keyboard.current.eKey.wasPressedThisFrame)
         {
             ActivateLever();
+            AudioManager.Instance.PlaySFX(_LeverFlip, 1);
         }
     }
 
@@ -55,8 +57,8 @@ public class Lever : MonoBehaviour
         }
 
 
-        if (pressEText != null)
-            pressEText.SetActive(false);
+        if (_pressEText != null)
+            _pressEText.SetActive(false);
 
         //Debug.Log("lever activated");
     }
@@ -67,8 +69,8 @@ public class Lever : MonoBehaviour
         {
             isPlayerInRange = true;
 
-            if (pressEText != null)
-                pressEText.SetActive(true);
+            if (_pressEText != null)
+                _pressEText.SetActive(true);
         }
     }
 
@@ -78,8 +80,8 @@ public class Lever : MonoBehaviour
         {
             isPlayerInRange = false;
 
-            if (pressEText != null)
-                pressEText.SetActive(false);
+            if (_pressEText != null)
+                _pressEText.SetActive(false);
         }
     }
 }

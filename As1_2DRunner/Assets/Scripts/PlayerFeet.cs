@@ -12,7 +12,7 @@ public class PlayerFeet : MonoBehaviour
         if (collision.CompareTag("Enemy"))
         {
             Destroy(collision.gameObject);
-            AudioManager.Instance.PlaySFX(SlimeDeath);
+            AudioManager.Instance.PlaySFX(SlimeDeath,1);
 
             Vector2 vel = playerRigidbody.linearVelocity;
             vel.y = bounceForce; 
