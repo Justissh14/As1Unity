@@ -2,9 +2,8 @@ using UnityEngine;
 
 public class AudioManager : MonoBehaviour
 {
-    static AudioManager Instance;
+    public static AudioManager Instance;
 
-    [SerializeField] private AudioSource bgmSource;
     [SerializeField] private AudioSource sfxSource;
 
     private void Awake()
@@ -22,28 +21,7 @@ public class AudioManager : MonoBehaviour
 
     public void PlaySFX(AudioClip clip)
     {
+        if (clip == null || sfxSource == null) return;
         sfxSource.PlayOneShot(clip);
     }
-
-    public void PlayBGM(AudioClip clip)
-    {
-        if (bgmSource.clip == clip) return;
-        bgmSource.clip = clip;
-        bgmSource.Play();
-
-    }
-
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    private void Start()
-    {
-        
-    }
-
-    // Update called once per frame
-    private void Update()
-    {
-
-    }
-
-
 }

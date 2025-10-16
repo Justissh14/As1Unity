@@ -9,6 +9,7 @@ public class TienPlayer : MonoBehaviour
     [SerializeField] private Transform _playerRotation;
     [SerializeField] private Animator _animator;
 
+
     private float _horizontalMovement;
     private bool _jumpPressed;
     private bool _isMoving;
@@ -20,7 +21,11 @@ public class TienPlayer : MonoBehaviour
 
     void OnCollisionEnter2D(Collision2D collision)
     {
-        
+        if(collision.gameObject.CompareTag("Enemy"))
+        {
+            TakeDamage(100);
+        }
+
         if (collision.contacts[0].normal.y > 0.5f)
             _isGrounded = true;
     }
@@ -123,6 +128,9 @@ public class TienPlayer : MonoBehaviour
         gameObject.SetActive(false);
         GameManager.Instance.GameOver();
     }
+
+
+   
 
 
 }
