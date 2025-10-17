@@ -12,6 +12,7 @@ public class PlayerFeet : MonoBehaviour
         if (collision.CompareTag("Enemy"))
         {
             Destroy(collision.gameObject);
+            FindAnyObjectByType<CounterUIManager>().AddKill(1);
             AudioManager.Instance.PlaySFX(SlimeDeath,1);
 
             Vector2 vel = playerRigidbody.linearVelocity;
