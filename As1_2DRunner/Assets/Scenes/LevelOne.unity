@@ -16004,7 +16004,7 @@ GameObject:
   - component: {fileID: 344394433}
   - component: {fileID: 344394432}
   m_Layer: 0
-  m_Name: Decor1
+  m_Name: DecorLayer1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -185362,7 +185362,7 @@ GameObject:
   - component: {fileID: 945643989}
   - component: {fileID: 945643988}
   m_Layer: 0
-  m_Name: DecorLayer
+  m_Name: DecorLayer2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -194326,7 +194326,7 @@ Transform:
   m_GameObject: {fileID: 1086041847}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -12.592, y: -2.329, z: 0}
+  m_LocalPosition: {x: -12.66, y: -2.3, z: 0}
   m_LocalScale: {x: 4, y: 4, z: 4}
   m_ConstrainProportionsScale: 1
   m_Children:

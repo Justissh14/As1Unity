@@ -7,14 +7,14 @@ public class PostProcessController : MonoBehaviour
     [SerializeField] private Camera targetCamera;
 
 
-    [Header("Assign your custom post-process material here")]
+    
     public Material postProcessMaterial;
 
-    [Header("Tint Settings")]
+    [Header("TintSettings")]
     [Range(0f, 1f)] public float tintStrength = 0.05f;
     public Color tintColor = Color.blue;
 
-    [Header("Rim Lighting Settings")]
+    [Header("RimLightingSettings")]
     [Range(0f, 1f)] public float rimStrength = 0.1f;
     public Color rimColor = Color.white;
 
